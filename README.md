@@ -1,16 +1,194 @@
-# Hollowroot 3D: Android downloads
+# Hollowroot 3D
 
-An open-world jungle survival game for Android phones. Gather by day, build, and survive the night.
+[![Watch the intro](intro.gif)](intro.mp4)
 
-## [⬇ Download the latest APK](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk)
+### [▶ Watch the intro, 2 minutes with sound](intro.mp4) · [Full HD](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-intro.mp4)
 
-1. Open the link above on a 64-bit (arm64) Android phone. It downloads `Hollowroot3D.apk`.
-2. Open the downloaded file and allow installs from your browser if Android asks.
+**An island fell asleep. You woke up at its edge, with a stick.**
 
-This is an early test build, not yet tested on a phone. On Android 9 and newer it is made to install over any earlier version and keep your saved game. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game. From 0.1.5 on, use **Check for updates** in the game.
+An open-world survival game for Android and Windows. Gather by day, build while there is light, get through the night. Find the people who are still awake, win a horse, raise a camp of your own, and walk out to the one who dreams it all. Made for grown-ups, fine for children: eerie, kind, dry humour, no gore.
 
-All versions and their notes are on the [Releases](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases) page.
+## Download
 
-This repo only holds the released APKs.
+| | File | Version |
+|---|---|---|
+| **Windows** 10 or 11, 64-bit | [**Hollowroot3D-Windows-0.1.23.zip**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-0.1.23.zip) | 0.1.23 |
+| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 0.1.20 with **Check for updates** in the game |
 
-Player body and motion clips: Universal Animation Library by Quaternius (CC0).
+**Windows:** unpack the zip and open `Hollowroot3D.exe`. Nothing is installed. The file is not signed for Windows, so it may warn you: *More info*, then *Run anyway*.
+
+**Android:** open the APK and allow installs from your browser if Android asks. Then press **Check for updates** in the game. It is made to install over older versions and keep your saved game on Android 9 and newer. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game.
+
+> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. The intro and this page show 0.1.23. Lessons, coins and shops (0.1.21) and watchtowers, tree houses, iron walls and the tribe (0.1.22) are **on Windows only for now**.
+
+**Contents:** [Pictures](#pictures) · [How to play](#how-to-play) · [Controls](#controls) · [The twelve lands](#the-twelve-lands) · [What the ground holds](#what-the-ground-holds) · [Building](#building) · [Your tribe](#your-tribe) · [People, coins and shops](#people-coins-and-shops) · [A horse](#a-horse-of-your-own) · [Night and the great dreams](#night-and-the-great-dreams) · [Versions](#versions) · [Thanks](#thanks-to)
+
+## Pictures
+
+| | |
+|---|---|
+| ![The jungle](pictures/01-jungle.jpg) The first valley | ![Old Giants](pictures/03-old-giants.jpg) Old Giants |
+| ![Building](pictures/04-build.jpg) A house before dark | ![Night](pictures/05-night-fight.jpg) What comes after |
+| ![Watchtower](pictures/06-watchtower.jpg) Out of reach | ![Horse](pictures/07-horse.jpg) A horse of your own |
+| ![Fernhollow](pictures/08-village.jpg) Fernhollow | ![Wagon Folk](pictures/09-wagon-folk.jpg) The Wagon Folk |
+| ![Your tribe](pictures/10-your-tribe.jpg) Your own people | ![Spore Deeps](pictures/02-spore-deeps.jpg) The Spore Deeps |
+| ![The Last Watch](pictures/11-last-watch.jpg) The Last Watch | ![The Old Grudge](pictures/12-old-grudge.jpg) The Old Grudge |
+| ![The Red Thirst](pictures/14-red-thirst.jpg) The Red Thirst | ![The Hollow King](pictures/13-the-hollow-king.jpg) The Hollow King |
+
+<details><summary><b>More pictures</b>: tower, tree house, shops, lessons, the cave, the lands, the animals, the map</summary>
+
+Watchtower, tree house, iron walls, your people and their tasks
+![Camp](pictures/camp.jpg)
+The way on the map, what each land holds, a shop, a lesson
+![Learning](pictures/learn.jpg)
+Fernhollow, the wagons, Goldenfield, Saltwick, a talk, the wagons at night
+![People](pictures/folk.jpg)
+A safehouse
+![House](pictures/house.jpg)
+The Miners' Deep
+![Cave](pictures/cave.jpg)
+What you dig and build
+![Dig](pictures/dig.jpg)
+Pale Birches, Singing Heath, Spore Deeps, Ashlands, Salt Shore, Old Giants
+![Lands](pictures/lands.jpg)
+Nights, lit by fireflies in the colour of the land
+![Nights](pictures/nights.jpg)
+Animals
+![Animals](pictures/animals.jpg)
+![Monkey, lynx, wild horse, mammoth](pictures/fouranimals.jpg)
+![Fox, spore toad, crab, ember lizard, ram, elk](pictures/newanimals.jpg)
+The same camp, from the first age to the last
+![Ages](pictures/ages.jpg)
+The whole island
+![Island](pictures/island.jpg)
+</details>
+
+## How to play
+
+A day lasts 5 minutes, dusk 50 seconds, a night not quite 3 minutes.
+
+1. **Gather.** Ferns give fiber, bushes berries, trees wood, grey rocks stone. An axe brings twice as much wood.
+2. **Light a fire** (5 wood, 3 stone) before dark. It heals you and burns what walks at night.
+3. **Build walls**, or climb to where they cannot follow.
+4. **Follow the gold star** on the map: it is where the tale goes on. The blue star is your next lesson.
+5. **Make better tools.** Wood, stone, bronze, iron. A stone pick opens copper and tin, a bronze pick opens iron.
+6. **Go further out.** The farther you have been, the more the island changes, for good and everywhere.
+
+The game teaches all of this itself, in 34 short lessons that pay 2 coins each. You can read them again under **Pause > How to play, and what lies where**.
+
+**Stamina** pays for blows, sprinting, rolling and blocking. It starts at 120 and can grow to 270 for good: by using it, by waking shrines, and by five meals that village shops cook.
+
+**Fighting.** Tap for a quick blow, hold and let go for a heavy one. Raise the shield just before a blow lands and whoever struck staggers. Nothing can hit you while you roll. Creatures flash before they strike. Swords, spears, axes, maces and crossbows come in four tiers, beside clubs, bows, slings, pitchforks and more.
+
+**Too scary?** Pause > *Nights: Gentle*. Half the harm, and you keep your things when you fall.
+
+## Controls
+
+| | Windows | Android |
+|---|---|---|
+| Move | W A S D | Left thumb |
+| Sprint / walk | Shift / Ctrl | Push past the ring / push a little |
+| Look | Mouse | Right thumb |
+| Attack, heavy blow | Left button, hold for heavy | Attack, hold for heavy |
+| Block | Right button | Block |
+| Roll / jump | R / Space | Dodge / Jump |
+| Pick up, chop, open, climb, ride | F | The button that appears |
+| Change weapon | Wheel or Q | Weapon slot |
+| Quick slots, eat | 1 to 5, E | Tap them |
+| Bag, craft, map, tale | B, C, M, T | Bag, round map, tale |
+| Roof all, next piece | G, V while building | Buttons while building |
+| Take down what you placed | Hold X | Hold the button |
+| Call your horse | H | Horse |
+| Pause, full screen | Esc, F11 | Pause |
+
+## The twelve lands
+
+8 x 8 km, 6 rivers, 7 lakes, 56 places to find. Every land has an animal that lives nowhere else and a shrine. Wake two shrines and they carry you to each other for a glowshard.
+
+| Land | In the ground, the most first |
+|---|---|
+| The Hollow Jungle | copper, coal, tin, clay |
+| The Drowned Marsh | clay, tin, coal |
+| The Golden Vale | copper, clay, gold |
+| The Stone Ridge | copper, iron, coal, tin, crystal, gold |
+| The White Peaks | iron, crystal, coal |
+| The Red Waste | tin, copper, coal, gold |
+| The Pale Birches | tin, copper, coal, clay |
+| The Singing Heath | copper, iron, coal, crystal |
+| The Spore Deeps | tin, crystal, iron, clay |
+| The Ashlands | iron, coal, copper, gold, crystal |
+| The Salt Shore | clay, copper, gold |
+| The Old Giants | iron, coal, crystal |
+
+## What the ground holds
+
+| | How it looks | What for |
+|---|---|---|
+| Copper | Orange veins in dark rock | Three to one tin, for bronze |
+| Tin | Pale, silvery veins | One to three copper, for bronze |
+| Iron | Blue-grey rock with rust on it | The best weapons, armor and the iron pick |
+| Coal | Black seams that hardly shine | Bronze with coal gives half as much again |
+| Clay | Low brown banks where the ground is wet and flat | The oven, and mortar for stone walls |
+| Crystal | Violet spikes. They glow a little at night | Lanterns, charms, and a good price |
+| Gold | Yellow veins, rare. Most of it lies deep, in the Miners' Deep | Charms, and the best price of all |
+
+The richest ground is in the **Miners' Deep**: ten rooms, one way in, bats, swinging logs, falling rocks. Take a torch.
+
+## Building
+
+| What | Costs | What it does |
+|---|---|---|
+| **House** | piece by piece | Floors, walls, windows, doors that lock. One press puts the whole roof on. Monsters have to break in |
+| **Watchtower** | 24 wood, 6 fiber | Climb it and shoot down. Most cannot reach you. Brutes hack at it, wisps float up |
+| **Tree house** | 36 wood, 16 fiber | On a kapok or a giant. A bed, a chest, and nothing breaks it |
+| **Iron wall, arrow slit, iron door** | 3 to 5 iron each, with stone or wood | Nothing breaks them. They will look for the weakest piece of your house, so leave none |
+| **Traps** | | Spikes, jaw trap, tripwire crossbow |
+
+Tower and tree house need a workbench close by, iron pieces a forge.
+
+## Your tribe
+
+Raise a **camp banner** (6 wood, 2 hides, 4 fiber) and put a bed near it for each guest. Up to six people come, one a day at most. Some ask for coins, and the later ones want to hear that you help others.
+
+Give each a task: **wood, stone, ore, food and fiber, guard, mend, come with me, rest.** What they bring goes into the banner's store. Each eats one thing a day from it. Nobody of yours can be hurt or lost.
+
+## People, coins and shops
+
+Twenty-one people live on the island, in three villages, in the travelling wagons of the **Wagon Folk**, and alone where nobody else would. They have 22 things to ask of you, and one long tale that joins all twelve lands.
+
+Coins come from lessons, from selling, from helping, and from what walks at night. Five shops each sell other things. Villages also share once a day: woodpiles, clay, fields, a well.
+
+## A horse of your own
+
+Pick 6 berries. Wild horses graze in the **Golden Vale**, in the east, by day. Walk up slowly, never run. When *Feed* appears, press it and stand still. Three times, and it is yours. It gallops at 14 m/s, comes when you whistle, and cannot die.
+
+## Night and the great dreams
+
+Four kinds of creature walk at night: shades, gnarls, wisps and brutes. Villages and wagons keep them away.
+
+<details><summary><b>The great dreams</b> (gives away some of the story)</summary>
+
+Five bosses: the **Last Watch** in the snow, the **Red Thirst** in the desert, the **Old Grudge** on the heath, the **Night Gardener** among the spores, and the **Nightmare** of the Hollow King. They show what they are about to do. A parry stops them for a moment, below half strength they get faster, and they are whole again when you run away. What you beat is sent off or set free.
+</details>
+
+## Versions
+
+| Version | What is new | Windows | Android |
+|---|---|---|---|
+| 0.1.23 | The intro; people sit on logs and stumps | Yes | Not yet |
+| 0.1.22 | Watchtowers, a tree house, iron walls, a tribe with tasks | Yes | Not yet |
+| 0.1.21 | Lessons and a guide, the next quest on the map, stamina that grows, coins, five shops | Yes | Not yet |
+| 0.1.20 | A whole roof with one press | Yes | Yes |
+| 0.1.19 | People, villages, the Wagon Folk, 22 quests, the story, five bosses | Yes | Yes |
+| 0.1.18 | The first cave, and horses to ride | Yes | Yes |
+| 0.1.17 | Monkeys, wild horses, lynx, mammoths; mouse and keys | Yes | Yes |
+| 0.1.16 | Brighter nights, fireflies, four new animals | Yes | Yes |
+| 0.1.15 | An island four times as large, six new lands, shrines that carry you | Yes | Yes |
+
+Older ones are on the [Releases](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases) page.
+
+## Thanks to
+
+Adobe Mixamo (people and bosses). [".Fuse Civilian 1"](https://sketchfab.com/3d-models/fuse-civilian-1-6fc4bddf4d364e6b9fa2f050011e03ce) by [Leonardo Carvalho](https://sketchfab.com/livrosparacriancas), licensed under [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/), changed for the game. "Medieval Civilian 3" by the same author. Universal Animation Library by Quaternius, CC0 (the player's body and movement). Made with Godot. The music of the intro was made for it.
+
+This repo holds the released game, its pictures and this page, not its source.
