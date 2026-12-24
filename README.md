@@ -12,10 +12,11 @@ An open-world survival game for Android and Windows. Gather by day, build while 
 
 | | File | Version |
 |---|---|---|
-| **Windows** 10 or 11, 64-bit | [**Hollowroot3D-Windows-0.1.23.zip**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-0.1.23.zip) | 0.1.23 |
+| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-0.1.24.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-0.1.24.exe) | 0.1.24, updates itself |
+| Windows, without installing | [Hollowroot3D-Windows-0.1.24.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-0.1.24.zip) | 0.1.24 |
 | **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 0.1.23 with **Check for updates** in the game |
 
-**Windows:** unpack the zip and open `Hollowroot3D.exe`. Nothing is installed. The file is not signed for Windows, so it may warn you: *More info*, then *Run anyway*.
+**Windows:** open the installer, no administrator needed. After that, **Check for updates** in the game fetches and installs new versions by itself. Or unpack the zip and open `Hollowroot3D.exe`. Neither is signed for Windows, so it may warn you: *More info*, then *Run anyway*. Your saved game stays, also when you remove the game.
 
 **Android:** open the APK and allow installs from your browser if Android asks. Then press **Check for updates** in the game. It is made to install over older versions and keep your saved game on Android 9 and newer. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game.
 
@@ -175,6 +176,7 @@ Five bosses: the **Last Watch** in the snow, the **Red Thirst** in the desert, t
 
 | Version | What is new | Windows | Android |
 |---|---|---|---|
+| 0.1.24 | An installer for Windows with updates from inside the game | Yes | Nothing new for it |
 | 0.1.23 | The intro; people sit on logs and stumps | Yes | Yes |
 | 0.1.22 | Watchtowers, a tree house, iron walls, a tribe with tasks | Yes | Yes |
 | 0.1.21 | Lessons and a guide, the next quest on the map, stamina that grows, coins, five shops | Yes | Yes |
