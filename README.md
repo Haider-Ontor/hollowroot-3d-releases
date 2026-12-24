@@ -13,13 +13,13 @@ An open-world survival game for Android and Windows. Gather by day, build while 
 | | File | Version |
 |---|---|---|
 | **Windows** 10 or 11, 64-bit | [**Hollowroot3D-Windows-0.1.23.zip**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-0.1.23.zip) | 0.1.23 |
-| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 0.1.20 with **Check for updates** in the game |
+| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 0.1.23 with **Check for updates** in the game |
 
 **Windows:** unpack the zip and open `Hollowroot3D.exe`. Nothing is installed. The file is not signed for Windows, so it may warn you: *More info*, then *Run anyway*.
 
 **Android:** open the APK and allow installs from your browser if Android asks. Then press **Check for updates** in the game. It is made to install over older versions and keep your saved game on Android 9 and newer. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game.
 
-> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. The intro and this page show 0.1.23. Lessons, coins and shops (0.1.21) and watchtowers, tree houses, iron walls and the tribe (0.1.22) are **on Windows only for now**.
+> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. On Android, press **Check for updates** after installing: lessons, shops, towers and the tribe come with it.
 
 **Contents:** [Pictures](#pictures) · [How to play](#how-to-play) · [Controls](#controls) · [The twelve lands](#the-twelve-lands) · [What the ground holds](#what-the-ground-holds) · [Building](#building) · [Your tribe](#your-tribe) · [People, coins and shops](#people-coins-and-shops) · [A horse](#a-horse-of-your-own) · [Night and the great dreams](#night-and-the-great-dreams) · [Versions](#versions) · [Thanks](#thanks-to)
 
@@ -175,9 +175,9 @@ Five bosses: the **Last Watch** in the snow, the **Red Thirst** in the desert, t
 
 | Version | What is new | Windows | Android |
 |---|---|---|---|
-| 0.1.23 | The intro; people sit on logs and stumps | Yes | Not yet |
-| 0.1.22 | Watchtowers, a tree house, iron walls, a tribe with tasks | Yes | Not yet |
-| 0.1.21 | Lessons and a guide, the next quest on the map, stamina that grows, coins, five shops | Yes | Not yet |
+| 0.1.23 | The intro; people sit on logs and stumps | Yes | Yes |
+| 0.1.22 | Watchtowers, a tree house, iron walls, a tribe with tasks | Yes | Yes |
+| 0.1.21 | Lessons and a guide, the next quest on the map, stamina that grows, coins, five shops | Yes | Yes |
 | 0.1.20 | A whole roof with one press | Yes | Yes |
 | 0.1.19 | People, villages, the Wagon Folk, 22 quests, the story, five bosses | Yes | Yes |
 | 0.1.18 | The first cave, and horses to ride | Yes | Yes |
