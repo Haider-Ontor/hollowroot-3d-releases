@@ -7,7 +7,7 @@ An open-world jungle survival game for Android phones. Gather by day, build, and
 1. Open the link above on a 64-bit (arm64) Android phone. It downloads `Hollowroot3D.apk`.
 2. Open the downloaded file and allow installs from your browser if Android asks.
 
-This is an early test build, not yet tested on a phone. A later version may need this one uninstalled first, which deletes the saved game.
+This is an early test build, not yet tested on a phone. If you have version 0.1.1, uninstall it first, which deletes its saved game. From 0.1.5 on, use **Check for updates** in the game.
 
 All versions and their notes are on the [Releases](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases) page.
 
