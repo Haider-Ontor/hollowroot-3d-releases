@@ -12,9 +12,9 @@ An open-world game for Android and Windows: a huge island, a long tale and a hor
 
 | | File | Version |
 |---|---|---|
-| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.1.0.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.1.0.exe) | 1.1.0, updates itself |
-| Windows, without installing | [Hollowroot3D-Windows-1.1.0.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.1.0.zip) | 1.1.0 |
-| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.1.0 (43 MB) with **Check for updates** in the game |
+| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.1.1.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.1.1.exe) | 1.1.1, updates itself |
+| Windows, without installing | [Hollowroot3D-Windows-1.1.1.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.1.1.zip) | 1.1.1 |
+| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.1.1 (43 MB) with **Check for updates** in the game |
 
 **Windows:** open the installer, no administrator needed. After that, **Check for updates** in the game fetches and installs new versions by itself. Or unpack the zip and open `Hollowroot3D.exe`. Neither is signed for Windows, so it may warn you: *More info*, then *Run anyway*. Your saved game stays, also when you remove the game.
 
@@ -183,6 +183,7 @@ Eight bosses. On the long tale: the **Last Watch** in the snow, the **Red Thirst
 
 | Version | What is new | Windows | Android |
 |---|---|---|---|
+| 1.1.1 | The lesson about copper and tin can be finished, and its star leads to real veins | Yes | Yes |
 | 1.1.0 | Real monsters: fallen knights, colossi, a dragon, a rider and a walking forge; a horse of your own from the start, with a whistle; quiet nights and days of 20 minutes; places held by guards; four quests, new swords, a lance and shields | Yes | Yes |
 | 1.0.0 | Real sounds for steps, weapons and every creature, a voice for everybody you meet, music; a new survivor with a face, backpack and armour you can see; finer weapons and creatures (0.1.25 and 0.1.26) | Yes | Yes |
 | 0.1.24 | An installer for Windows with updates from inside the game | Yes | Nothing new for it |
