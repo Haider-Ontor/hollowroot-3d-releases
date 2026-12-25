@@ -12,17 +12,17 @@ An open-world game for Android and Windows: a huge island, a long tale and a hor
 
 | | File | Version |
 |---|---|---|
-| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.2.0.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.2.0.exe) | 1.2.0, updates itself |
-| Windows, without installing | [Hollowroot3D-Windows-1.2.0.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.2.0.zip) | 1.2.0 |
-| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.2.0 (44 MB) with **Check for updates** in the game |
+| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.5.0.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v1.5.0/Hollowroot3D-Setup-1.5.0.exe) | 1.5.0, updates itself |
+| Windows, without installing | [Hollowroot3D-Windows-1.5.0.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v1.5.0/Hollowroot3D-Windows-1.5.0.zip) | 1.5.0 |
+| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 1.5.0, 105 MB, everything in one download |
 
 **Windows:** open the installer, no administrator needed. After that, **Check for updates** in the game fetches and installs new versions by itself. Or unpack the zip and open `Hollowroot3D.exe`. Neither is signed for Windows, so it may warn you: *More info*, then *Run anyway*. Your saved game stays, also when you remove the game.
 
-**Android:** open the APK and allow installs from your browser if Android asks. Then press **Check for updates** in the game. It is made to install over older versions and keep your saved game on Android 9 and newer. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game.
+**Android:** open the APK and allow installs from your browser if Android asks. If you have the game already, **Check for updates** in it fetches this version too, and Android asks once to install it. It is made to install over older versions and keep your saved game on Android 9 and newer. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game.
 
-> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. On Android, press **Check for updates** after installing: the new monsters, your horse, the new survivor, sounds and voices, lessons, shops, towers and the tribe come with it.
+> **This is an early test build.** It has not been tested on a phone yet, and only on one PC.
 
-**Contents:** [Pictures](#pictures) · [How to play](#how-to-play) · [Controls](#controls) · [The twelve lands](#the-twelve-lands) · [What the ground holds](#what-the-ground-holds) · [Building](#building) · [Your tribe](#your-tribe) · [People, coins and shops](#people-coins-and-shops) · [A horse](#a-horse-of-your-own) · [Guards and great dreams](#guards-nights-and-the-great-dreams) · [Versions](#versions) · [Thanks](#thanks-to)
+**Contents:** [Pictures](#pictures) · [How to play](#how-to-play) · [Controls](#controls) · [The twelve lands](#the-twelve-lands) · [What the ground holds](#what-the-ground-holds) · [Building](#building) · [Your tribe](#your-tribe) · [People, coins and shops](#people-coins-and-shops) · [A horse](#a-horse-of-your-own) · [Forts and captains](#forts-and-captains) · [Guards and great dreams](#guards-nights-and-the-great-dreams) · [Versions](#versions) · [Thanks](#thanks-to)
 
 ## Pictures
 
@@ -174,9 +174,15 @@ Coins come from lessons, from selling, from helping, and from the monsters you s
 
 It is yours from the start. It follows you, grazes when you stand, and comes to your side when you whistle. It gallops at 14 m/s and cannot die. For another coat, win a wild one in the **Golden Vale**, in the east, by day: bring 6 berries, walk up slowly, never run, and *Feed* it three times.
 
+## Forts and captains
+
+- **Bandits** hold the camps and twelve forts, one in each land. Every fort has a chief with a name, and five monsters hold old places.
+- **Raise your banner** where you have won. The place brings coins and keeps the night away, as long as enough of your people run it. With too few, bandits take it back. One fort can become your **capital**.
+- **Twenty-three captains** can join you: help them, do a deed for them, or free them from a fort. Two fight beside you, the others lead your places.
+
 ## Guards, nights and the great dreams
 
-The King's fallen guard, knights in old armour, and colossi of black rock hold camps, stone rings, idols and bridges, by day and by night. They wait for you and do not come looking. Send them all off and the place is free for six days. A few shades and wisps wander at night. Villages and wagons keep them away.
+The King's fallen guard, knights in old armour, and colossi of black rock hold stone rings, idols and bridges, by day and by night. They wait for you and do not come looking. Send them all off and the place is free for six days. A few shades and wisps wander at night. Villages and wagons keep them away.
 
 <details><summary><b>The great dreams</b> (gives away some of the story)</summary>
 
@@ -187,6 +193,9 @@ Eight bosses. On the long tale: the **Last Watch** in the snow, the **Red Thirst
 
 | Version | What is new | Windows | Android |
 |---|---|---|---|
+| 1.5.0 | Every fort has a chief with a name, five monsters hold old places, and seven new captains wait to be freed. A new full version for Android | Yes | Yes |
+| 1.4.0 | Sixteen captains who can join you, fight beside you or lead your places | Yes | Yes |
+| 1.3.0 | Bandits, twelve forts, your banner over places run by your people, a capital | Yes | Yes |
 | 1.2.0 | Houses of up to four storeys, with stairs, railings and pillars; Go home on the map, when nothing is after you | Yes | Yes |
 | 1.1.1 | The lesson about copper and tin can be finished, and its star leads to real veins | Yes | Yes |
 | 1.1.0 | Real monsters: fallen knights, colossi, a dragon, a rider and a walking forge; a horse of your own from the start, with a whistle; quiet nights and days of 20 minutes; places held by guards; four quests, new swords, a lance and shields | Yes | Yes |
@@ -208,7 +217,7 @@ Older ones are on the [Releases](https://github.com/Haider-Ontor/hollowroot-3d-r
 
 Adobe Mixamo (people and bosses). [".Fuse Civilian 1"](https://sketchfab.com/3d-models/fuse-civilian-1-6fc4bddf4d364e6b9fa2f050011e03ce) by [Leonardo Carvalho](https://sketchfab.com/livrosparacriancas), licensed under [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/), changed for the game. "Medieval Civilian 3" by the same author. Universal Animation Library by Quaternius, CC0 (the player's body and movement). Made with Godot. The music of the intro was made for it.
 
-Monsters, horse, weapons and shields, from [Sketchfab](https://sketchfab.com), licensed under [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/), changed for the game: "VULKAROS // The Emberforged Juggernaut", "RHAUM // The Hellforged Colossus" and "THE HOLY RIDER // Mounted Crusader" by Atahan3D; ["Knight"](https://sketchfab.com/3d-models/knight-d62d60d5e4304d2cb08b2b1678ae4215) by danielgobr481; "Demon Dragon Full Texture" by endlessvoidmc; "Medieval: Random Weapons" by DanielAndersson; "Fantasy Longsword" by muertoHambre; "Sculptober Day 22: Point" by LionRiderKing; "Fantasy Sword" by EliecerPinto; "Lance of the Primordials" by vervoortward; "Viking round shield" by ddamlayagli; "Fantasy Wolf Shield" by barend19. The horse is "Balt Horse 12-13th century" by RumiFerrus (Sketchfab Standard licence).
+Monsters, horse, weapons and shields, from [Sketchfab](https://sketchfab.com), licensed under [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/), changed for the game: "VULKAROS // The Emberforged Juggernaut", "RHAUM // The Hellforged Colossus" and "THE HOLY RIDER // Mounted Crusader" by Atahan3D; also by [Atahan3D](https://sketchfab.com/Atahan3D): VARGHEN, VORMAK, DRAEVYRA, BRONTHAK, ZHENKAR, VAELDRIS, MALDRAVEN, NYXARIEL, DRAKFORGE, ASTRAVYNE, VORZELITH, GORETHAX, KROVATH, GORTHAZUL, NULLSAINT, GORETHRAX, ORDEVAL, ASTRID VARENN, AURENCAST, EIRVANNA, DRAEVORN, DURNHELM and ELYNDRA; ["Frost Giant"](https://sketchfab.com/3d-models/frost-giant-4837bf005d82491ba7de4e647278f905) by toro ardido modelos 3d; ["Knight"](https://sketchfab.com/3d-models/knight-d62d60d5e4304d2cb08b2b1678ae4215) by danielgobr481; "Demon Dragon Full Texture" by endlessvoidmc; "Medieval: Random Weapons" by DanielAndersson; "Fantasy Longsword" by muertoHambre; "Sculptober Day 22: Point" by LionRiderKing; "Fantasy Sword" by EliecerPinto; "Lance of the Primordials" by vervoortward; "Viking round shield" by ddamlayagli; "Fantasy Wolf Shield" by barend19. The horse is "Balt Horse 12-13th century" by RumiFerrus (Sketchfab Standard licence).
 
 Voices: spoken by a computer with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache-2.0). Sounds and music: recordings given away under CC0 on [OpenGameArt](https://opengameart.org), by rubberduck, Kenney, HaelDB, RandomMind, SubspaceAudio, qubodup, StarNinjas, pauliuw, AntumDeluge, artisticdude, Ogrebane, Darsycho, TinyWorlds, wobbleboxx, JaggedStone, EZduzziteh, Wolfgang_, Aj_, Rango Mango and Some Weirdo.
 
