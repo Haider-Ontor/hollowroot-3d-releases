@@ -6,27 +6,29 @@
 
 **An island fell asleep. You woke up at its edge, with a stick.**
 
-An open-world survival game for Android and Windows. Gather by day, build while there is light, get through the night. Find the people who are still awake, win a horse, raise a camp of your own, and walk out to the one who dreams it all. Made for grown-ups, fine for children: eerie, kind, dry humour, no gore.
+An open-world game for Android and Windows: a huge island, a long tale and a horse of your own from the first minute. Ride out, find the people who are still awake, free the places the fallen guard holds, raise a camp of your own, and walk out to the one who dreams it all. Made for grown-ups, fine for children: eerie, kind, dry humour, no gore.
 
 ## Download
 
 | | File | Version |
 |---|---|---|
-| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.0.0.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.0.0.exe) | 1.0.0, updates itself |
-| Windows, without installing | [Hollowroot3D-Windows-1.0.0.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.0.0.zip) | 1.0.0 |
-| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.0.0 (33 MB) with **Check for updates** in the game |
+| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.1.0.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.1.0.exe) | 1.1.0, updates itself |
+| Windows, without installing | [Hollowroot3D-Windows-1.1.0.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.1.0.zip) | 1.1.0 |
+| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.1.0 (43 MB) with **Check for updates** in the game |
 
 **Windows:** open the installer, no administrator needed. After that, **Check for updates** in the game fetches and installs new versions by itself. Or unpack the zip and open `Hollowroot3D.exe`. Neither is signed for Windows, so it may warn you: *More info*, then *Run anyway*. Your saved game stays, also when you remove the game.
 
 **Android:** open the APK and allow installs from your browser if Android asks. Then press **Check for updates** in the game. It is made to install over older versions and keep your saved game on Android 9 and newer. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game.
 
-> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. On Android, press **Check for updates** after installing: the new survivor, sounds and voices, lessons, shops, towers and the tribe come with it.
+> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. On Android, press **Check for updates** after installing: the new monsters, your horse, the new survivor, sounds and voices, lessons, shops, towers and the tribe come with it.
 
-**Contents:** [Pictures](#pictures) · [How to play](#how-to-play) · [Controls](#controls) · [The twelve lands](#the-twelve-lands) · [What the ground holds](#what-the-ground-holds) · [Building](#building) · [Your tribe](#your-tribe) · [People, coins and shops](#people-coins-and-shops) · [A horse](#a-horse-of-your-own) · [Night and the great dreams](#night-and-the-great-dreams) · [Versions](#versions) · [Thanks](#thanks-to)
+**Contents:** [Pictures](#pictures) · [How to play](#how-to-play) · [Controls](#controls) · [The twelve lands](#the-twelve-lands) · [What the ground holds](#what-the-ground-holds) · [Building](#building) · [Your tribe](#your-tribe) · [People, coins and shops](#people-coins-and-shops) · [A horse](#a-horse-of-your-own) · [Guards and great dreams](#guards-nights-and-the-great-dreams) · [Versions](#versions) · [Thanks](#thanks-to)
 
 ## Pictures
 
-The survivor since 1.0.0; the intro and the older pictures below still show the one before
+New in 1.1.0: your horse, a dragon, a late rider and a fire that walks. The intro and the pictures below are older
+![New in 1.1.0](pictures/new-1.1.jpg)
+The survivor since 1.0.0
 ![The survivor](pictures/survivor.jpg)
 Creatures of day and night
 ![Creatures](pictures/creatures.jpg)
@@ -71,10 +73,10 @@ The whole island
 
 ## How to play
 
-A day lasts 5 minutes, dusk 50 seconds, a night not quite 3 minutes.
+A day takes 20 minutes: about 11 of light, 2 of dusk and 6 of night. There are no waves to survive.
 
 1. **Gather.** Ferns give fiber, bushes berries, trees wood, grey rocks stone. An axe brings twice as much wood.
-2. **Light a fire** (5 wood, 3 stone) before dark. It heals you and burns what walks at night.
+2. **Light a fire** (5 wood, 3 stone) before dark. It heals you and burns monsters that come near.
 3. **Build walls**, or climb to where they cannot follow.
 4. **Follow the gold star** on the map: it is where the tale goes on. The blue star is your next lesson.
 5. **Make better tools.** Wood, stone, bronze, iron. A stone pick opens copper and tin, a bronze pick opens iron.
@@ -104,7 +106,7 @@ The game teaches all of this itself, in 34 short lessons that pay 2 coins each. 
 | Bag, craft, map, tale | B, C, M, T | Bag, round map, tale |
 | Roof all, next piece | G, V while building | Buttons while building |
 | Take down what you placed | Hold X | Hold the button |
-| Call your horse | H | Horse |
+| Whistle for your horse | H | Whistle |
 | Pause, full screen | Esc, F11 | Pause |
 
 ## The twelve lands
@@ -145,7 +147,7 @@ The richest ground is in the **Miners' Deep**: ten rooms, one way in, bats, swin
 | What | Costs | What it does |
 |---|---|---|
 | **House** | piece by piece | Floors, walls, windows, doors that lock. One press puts the whole roof on. Monsters have to break in |
-| **Watchtower** | 24 wood, 6 fiber | Climb it and shoot down. Most cannot reach you. Brutes hack at it, wisps float up |
+| **Watchtower** | 24 wood, 6 fiber | Climb it and shoot down. Most cannot reach you. Colossi hack at it, wisps float up |
 | **Tree house** | 36 wood, 16 fiber | On a kapok or a giant. A bed, a chest, and nothing breaks it |
 | **Iron wall, arrow slit, iron door** | 3 to 5 iron each, with stone or wood | Nothing breaks them. They will look for the weakest piece of your house, so leave none |
 | **Traps** | | Spikes, jaw trap, tripwire crossbow |
@@ -160,27 +162,28 @@ Give each a task: **wood, stone, ore, food and fiber, guard, mend, come with me,
 
 ## People, coins and shops
 
-Twenty-one people live on the island, in three villages, in the travelling wagons of the **Wagon Folk**, and alone where nobody else would. They have 22 things to ask of you, and one long tale that joins all twelve lands.
+Twenty-one people live on the island, in three villages, in the travelling wagons of the **Wagon Folk**, and alone where nobody else would. They have 26 things to ask of you, and one long tale that joins all twelve lands.
 
-Coins come from lessons, from selling, from helping, and from what walks at night. Five shops each sell other things. Villages also share once a day: woodpiles, clay, fields, a well.
+Coins come from lessons, from selling, from helping, and from the monsters you send off. Five shops each sell other things. Villages also share once a day: woodpiles, clay, fields, a well.
 
 ## A horse of your own
 
-Pick 6 berries. Wild horses graze in the **Golden Vale**, in the east, by day. Walk up slowly, never run. When *Feed* appears, press it and stand still. Three times, and it is yours. It gallops at 14 m/s, comes when you whistle, and cannot die.
+It is yours from the start. It follows you, grazes when you stand, and comes to your side when you whistle. It gallops at 14 m/s and cannot die. For another coat, win a wild one in the **Golden Vale**, in the east, by day: bring 6 berries, walk up slowly, never run, and *Feed* it three times.
 
-## Night and the great dreams
+## Guards, nights and the great dreams
 
-Four kinds of creature walk at night: shades, gnarls, wisps and brutes. Villages and wagons keep them away.
+The King's fallen guard, knights in old armour, and colossi of black rock hold camps, stone rings, idols and bridges, by day and by night. They wait for you and do not come looking. Send them all off and the place is free for six days. A few shades and wisps wander at night. Villages and wagons keep them away.
 
 <details><summary><b>The great dreams</b> (gives away some of the story)</summary>
 
-Five bosses: the **Last Watch** in the snow, the **Red Thirst** in the desert, the **Old Grudge** on the heath, the **Night Gardener** among the spores, and the **Nightmare** of the Hollow King. They show what they are about to do. A parry stops them for a moment, below half strength they get faster, and they are whole again when you run away. What you beat is sent off or set free.
+Eight bosses. On the long tale: the **Last Watch** in the snow, the **Red Thirst** in the desert, the **Old Grudge** on the heath, the **Night Gardener** among the spores, and the **Nightmare** of the Hollow King. Beside the road: the **Fire That Walks** in the Ashlands, the **Rider Who Is Late** on the south road, and the **First Nightmare**, a dragon in the White Peaks. They show what they are about to do. A parry stops them for a moment, below half strength they get faster, and they are whole again when you run away. What you beat is sent off or set free.
 </details>
 
 ## Versions
 
 | Version | What is new | Windows | Android |
 |---|---|---|---|
+| 1.1.0 | Real monsters: fallen knights, colossi, a dragon, a rider and a walking forge; a horse of your own from the start, with a whistle; quiet nights and days of 20 minutes; places held by guards; four quests, new swords, a lance and shields | Yes | Yes |
 | 1.0.0 | Real sounds for steps, weapons and every creature, a voice for everybody you meet, music; a new survivor with a face, backpack and armour you can see; finer weapons and creatures (0.1.25 and 0.1.26) | Yes | Yes |
 | 0.1.24 | An installer for Windows with updates from inside the game | Yes | Nothing new for it |
 | 0.1.23 | The intro; people sit on logs and stumps | Yes | Yes |
@@ -198,6 +201,8 @@ Older ones are on the [Releases](https://github.com/Haider-Ontor/hollowroot-3d-r
 ## Thanks to
 
 Adobe Mixamo (people and bosses). [".Fuse Civilian 1"](https://sketchfab.com/3d-models/fuse-civilian-1-6fc4bddf4d364e6b9fa2f050011e03ce) by [Leonardo Carvalho](https://sketchfab.com/livrosparacriancas), licensed under [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/), changed for the game. "Medieval Civilian 3" by the same author. Universal Animation Library by Quaternius, CC0 (the player's body and movement). Made with Godot. The music of the intro was made for it.
+
+Monsters, horse, weapons and shields, from [Sketchfab](https://sketchfab.com), licensed under [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/), changed for the game: "VULKAROS // The Emberforged Juggernaut", "RHAUM // The Hellforged Colossus" and "THE HOLY RIDER // Mounted Crusader" by Atahan3D; ["Knight"](https://sketchfab.com/3d-models/knight-d62d60d5e4304d2cb08b2b1678ae4215) by danielgobr481; "Demon Dragon Full Texture" by endlessvoidmc; "Medieval: Random Weapons" by DanielAndersson; "Fantasy Longsword" by muertoHambre; "Sculptober Day 22: Point" by LionRiderKing; "Fantasy Sword" by EliecerPinto; "Lance of the Primordials" by vervoortward; "Viking round shield" by ddamlayagli; "Fantasy Wolf Shield" by barend19. The horse is "Balt Horse 12-13th century" by RumiFerrus (Sketchfab Standard licence).
 
 Voices: spoken by a computer with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache-2.0). Sounds and music: recordings given away under CC0 on [OpenGameArt](https://opengameart.org), by rubberduck, Kenney, HaelDB, RandomMind, SubspaceAudio, qubodup, StarNinjas, pauliuw, AntumDeluge, artisticdude, Ogrebane, Darsycho, TinyWorlds, wobbleboxx, JaggedStone, EZduzziteh, Wolfgang_, Aj_, Rango Mango and Some Weirdo.
 
