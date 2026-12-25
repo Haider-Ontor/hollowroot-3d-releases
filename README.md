@@ -12,9 +12,9 @@ An open-world game for Android and Windows: a huge island, a long tale and a hor
 
 | | File | Version |
 |---|---|---|
-| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.1.1.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.1.1.exe) | 1.1.1, updates itself |
-| Windows, without installing | [Hollowroot3D-Windows-1.1.1.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.1.1.zip) | 1.1.1 |
-| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.1.1 (43 MB) with **Check for updates** in the game |
+| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.2.0.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.2.0.exe) | 1.2.0, updates itself |
+| Windows, without installing | [Hollowroot3D-Windows-1.2.0.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.2.0.zip) | 1.2.0 |
+| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.2.0 (44 MB) with **Check for updates** in the game |
 
 **Windows:** open the installer, no administrator needed. After that, **Check for updates** in the game fetches and installs new versions by itself. Or unpack the zip and open `Hollowroot3D.exe`. Neither is signed for Windows, so it may warn you: *More info*, then *Run anyway*. Your saved game stays, also when you remove the game.
 
@@ -82,7 +82,7 @@ A day takes 20 minutes: about 11 of light, 2 of dusk and 6 of night. There are n
 5. **Make better tools.** Wood, stone, bronze, iron. A stone pick opens copper and tin, a bronze pick opens iron.
 6. **Go further out.** The farther you have been, the more the island changes, for good and everywhere.
 
-The game teaches all of this itself, in 34 short lessons that pay 2 coins each. You can read them again under **Pause > How to play, and what lies where**.
+The game teaches all of this itself, in 36 short lessons that pay 2 coins each. You can read them again under **Pause > How to play, and what lies where**.
 
 **Stamina** pays for blows, sprinting, rolling and blocking. It starts at 120 and can grow to 270 for good: by using it, by waking shrines, and by five meals that village shops cook.
 
@@ -107,6 +107,7 @@ The game teaches all of this itself, in 34 short lessons that pay 2 coins each. 
 | Roof all, next piece | G, V while building | Buttons while building |
 | Take down what you placed | Hold X | Hold the button |
 | Whistle for your horse | H | Whistle |
+| Go home | N, or the button on the map | The button on the map |
 | Pause, full screen | Esc, F11 | Pause |
 
 ## The twelve lands
@@ -147,10 +148,13 @@ The richest ground is in the **Miners' Deep**: ten rooms, one way in, bats, swin
 | What | Costs | What it does |
 |---|---|---|
 | **House** | piece by piece | Floors, walls, windows, doors that lock. One press puts the whole roof on. Monsters have to break in |
+| **More storeys**, up to four | upper floor 5 wood, stairs 10, railing 2, pillar 3 | Build on whichever storey you stand on. A floor needs a wall, a pillar or stairs near it, and comes down when they go. Monsters climb stairs too, if they find an open door |
 | **Watchtower** | 24 wood, 6 fiber | Climb it and shoot down. Most cannot reach you. Colossi hack at it, wisps float up |
 | **Tree house** | 36 wood, 16 fiber | On a kapok or a giant. A bed, a chest, and nothing breaks it |
 | **Iron wall, arrow slit, iron door** | 3 to 5 iron each, with stone or wood | Nothing breaks them. They will look for the weakest piece of your house, so leave none |
 | **Traps** | | Spikes, jaw trap, tripwire crossbow |
+
+**Go home** on the island map takes you to your bed, else your banner, else your house. It is free and works from anywhere, but not while something is after you, just after a blow, or while you swim.
 
 Tower and tree house need a workbench close by, iron pieces a forge.
 
@@ -183,6 +187,7 @@ Eight bosses. On the long tale: the **Last Watch** in the snow, the **Red Thirst
 
 | Version | What is new | Windows | Android |
 |---|---|---|---|
+| 1.2.0 | Houses of up to four storeys, with stairs, railings and pillars; Go home on the map, when nothing is after you | Yes | Yes |
 | 1.1.1 | The lesson about copper and tin can be finished, and its star leads to real veins | Yes | Yes |
 | 1.1.0 | Real monsters: fallen knights, colossi, a dragon, a rider and a walking forge; a horse of your own from the start, with a whistle; quiet nights and days of 20 minutes; places held by guards; four quests, new swords, a lance and shields | Yes | Yes |
 | 1.0.0 | Real sounds for steps, weapons and every creature, a voice for everybody you meet, music; a new survivor with a face, backpack and armour you can see; finer weapons and creatures (0.1.25 and 0.1.26) | Yes | Yes |
