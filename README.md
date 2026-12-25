@@ -12,19 +12,24 @@ An open-world survival game for Android and Windows. Gather by day, build while 
 
 | | File | Version |
 |---|---|---|
-| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-0.1.24.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-0.1.24.exe) | 0.1.24, updates itself |
-| Windows, without installing | [Hollowroot3D-Windows-0.1.24.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-0.1.24.zip) | 0.1.24 |
-| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 0.1.23 with **Check for updates** in the game |
+| **Windows** 10 or 11, 64-bit: installer | [**Hollowroot3D-Setup-1.0.0.exe**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Setup-1.0.0.exe) | 1.0.0, updates itself |
+| Windows, without installing | [Hollowroot3D-Windows-1.0.0.zip](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/download/v0.1.14/Hollowroot3D-Windows-1.0.0.zip) | 1.0.0 |
+| **Android**, 64-bit (arm64) | [**Hollowroot3D.apk**](https://github.com/Haider-Ontor/hollowroot-3d-releases/releases/latest/download/Hollowroot3D.apk) | 0.1.14, then 1.0.0 (33 MB) with **Check for updates** in the game |
 
 **Windows:** open the installer, no administrator needed. After that, **Check for updates** in the game fetches and installs new versions by itself. Or unpack the zip and open `Hollowroot3D.exe`. Neither is signed for Windows, so it may warn you: *More info*, then *Run anyway*. Your saved game stays, also when you remove the game.
 
 **Android:** open the APK and allow installs from your browser if Android asks. Then press **Check for updates** in the game. It is made to install over older versions and keep your saved game on Android 9 and newer. On Android 7 and 8, uninstall 0.1.5 or 0.1.6 first, which deletes its saved game.
 
-> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. On Android, press **Check for updates** after installing: lessons, shops, towers and the tribe come with it.
+> **This is an early test build.** It has not been tested on a phone yet, and only on one PC. On Android, press **Check for updates** after installing: the new survivor, sounds and voices, lessons, shops, towers and the tribe come with it.
 
 **Contents:** [Pictures](#pictures) · [How to play](#how-to-play) · [Controls](#controls) · [The twelve lands](#the-twelve-lands) · [What the ground holds](#what-the-ground-holds) · [Building](#building) · [Your tribe](#your-tribe) · [People, coins and shops](#people-coins-and-shops) · [A horse](#a-horse-of-your-own) · [Night and the great dreams](#night-and-the-great-dreams) · [Versions](#versions) · [Thanks](#thanks-to)
 
 ## Pictures
+
+The survivor since 1.0.0; the intro and the older pictures below still show the one before
+![The survivor](pictures/survivor.jpg)
+Creatures of day and night
+![Creatures](pictures/creatures.jpg)
 
 | | |
 |---|---|
@@ -176,6 +181,7 @@ Five bosses: the **Last Watch** in the snow, the **Red Thirst** in the desert, t
 
 | Version | What is new | Windows | Android |
 |---|---|---|---|
+| 1.0.0 | Real sounds for steps, weapons and every creature, a voice for everybody you meet, music; a new survivor with a face, backpack and armour you can see; finer weapons and creatures (0.1.25 and 0.1.26) | Yes | Yes |
 | 0.1.24 | An installer for Windows with updates from inside the game | Yes | Nothing new for it |
 | 0.1.23 | The intro; people sit on logs and stumps | Yes | Yes |
 | 0.1.22 | Watchtowers, a tree house, iron walls, a tribe with tasks | Yes | Yes |
@@ -192,5 +198,7 @@ Older ones are on the [Releases](https://github.com/Haider-Ontor/hollowroot-3d-r
 ## Thanks to
 
 Adobe Mixamo (people and bosses). [".Fuse Civilian 1"](https://sketchfab.com/3d-models/fuse-civilian-1-6fc4bddf4d364e6b9fa2f050011e03ce) by [Leonardo Carvalho](https://sketchfab.com/livrosparacriancas), licensed under [CC-BY-4.0](http://creativecommons.org/licenses/by/4.0/), changed for the game. "Medieval Civilian 3" by the same author. Universal Animation Library by Quaternius, CC0 (the player's body and movement). Made with Godot. The music of the intro was made for it.
+
+Voices: spoken by a computer with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache-2.0). Sounds and music: recordings given away under CC0 on [OpenGameArt](https://opengameart.org), by rubberduck, Kenney, HaelDB, RandomMind, SubspaceAudio, qubodup, StarNinjas, pauliuw, AntumDeluge, artisticdude, Ogrebane, Darsycho, TinyWorlds, wobbleboxx, JaggedStone, EZduzziteh, Wolfgang_, Aj_, Rango Mango and Some Weirdo.
 
 This repo holds the released game, its pictures and this page, not its source.
